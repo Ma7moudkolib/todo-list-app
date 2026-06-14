@@ -36,3 +36,20 @@
     transform: rotate(360deg);
   }
 }
+
+.iconButton{
+  transition: all 0.3s !important;
+}
+.iconButton:hover{
+  background-color: rgb(191, 201, 209) !important;
+  box-shadow: 0px 8px 8px rgb(0, 0, 0, 0.3) !important;
+}
+
+.todoItem{
+  transition: all 0.3s !important;
+}
+.todoItem:hover{
+  padding-bottom: 20px !important;
+  padding-top: 20px !important;
+  box-shadow: 0px 8px 8px rgb(0, 0, 0, 0.3) !important;
+}
